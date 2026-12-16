@@ -1,8 +1,10 @@
 # Combined ad-blocking domain list
 # Sources: adaway easylist
-# Generated: 2026-11-15 16:44:43 UTC
-# Total domains: 19228
+# Generated: 2026-12-16 04:37:42 UTC
+# Total domains: 19250
 #
+127.0.0.1 0.jump.shinyalto.pro
+127.0.0.1 0.lift.openhorse.me
 127.0.0.1 0.nextyourcontent.com
 127.0.0.1 00000.uno
 127.0.0.1 006.free-counter.co.uk
@@ -18,6 +20,8 @@
 127.0.0.1 1-bmo-client-login.com
 127.0.0.1 1-directshipmtdhlsexpress-order.help
 127.0.0.1 1.allyes.com.cn
+127.0.0.1 1.jump.shinyalto.pro
+127.0.0.1 1.lift.openhorse.me
 127.0.0.1 10-letter-words.com
 127.0.0.1 10.im.cz
 127.0.0.1 100016075.collect.igodigital.com
@@ -72,6 +76,8 @@
 127.0.0.1 1uk.cqcounter.com
 127.0.0.1 1us.cqcounter.com
 127.0.0.1 1xxx.cqcounter.com
+127.0.0.1 2.jump.shinyalto.pro
+127.0.0.1 2.lift.openhorse.me
 127.0.0.1 2.maaqkj.com
 127.0.0.1 2.marketbanker.com
 127.0.0.1 2.speedknow.co
@@ -126,6 +132,8 @@
 127.0.0.1 2roueselectrique.fr
 127.0.0.1 2site.com
 127.0.0.1 2x1gratis.com
+127.0.0.1 3.jump.shinyalto.pro
+127.0.0.1 3.lift.openhorse.me
 127.0.0.1 30572.api.swrve.com
 127.0.0.1 30572.content.swrve.com
 127.0.0.1 30736.api.swrve.com
@@ -170,6 +178,8 @@
 127.0.0.1 3s-smart-rtb-cdn.mobvista.com
 127.0.0.1 3s-smart-rtb.mobvista.com
 127.0.0.1 4-counter.com
+127.0.0.1 4.jump.shinyalto.pro
+127.0.0.1 4.lift.openhorse.me
 127.0.0.1 404mobi.com
 127.0.0.1 409.api.swrve.com
 127.0.0.1 409.content.swrve.com
@@ -203,6 +213,8 @@
 127.0.0.1 4th3d48.com
 127.0.0.1 5-7-3-ios.userflows.ingest.crittercism.com
 127.0.0.1 5-9-5-ios.userflows.ingest.crittercism.com
+127.0.0.1 5.jump.shinyalto.pro
+127.0.0.1 5.lift.openhorse.me
 127.0.0.1 51ginkgo.com
 127.0.0.1 5290727.fls.doubleclick.net
 127.0.0.1 53.localytics.com
@@ -210,6 +222,8 @@
 127.0.0.1 59-106-20-39.r-bl100.sakura.ne.jp
 127.0.0.1 5ew8d-b3mmu.ads.tremorhub.com
 127.0.0.1 5nbh3-h9cpz.ads.tremorhub.com
+127.0.0.1 6.jump.shinyalto.pro
+127.0.0.1 6.lift.openhorse.me
 127.0.0.1 602.lazulya.com
 127.0.0.1 6093eccf-6734-4877-ac8b-83d6d0e27b46.edge.permutive.app
 127.0.0.1 6159.genieessp.com
@@ -227,6 +241,8 @@
 127.0.0.1 6psex-sootr.ads.tremorhub.com
 127.0.0.1 6range.fr
 127.0.0.1 6w1.sharedlinkconnect.com
+127.0.0.1 7.jump.shinyalto.pro
+127.0.0.1 7.lift.openhorse.me
 127.0.0.1 7227272.collect.igodigital.com
 127.0.0.1 7336.deeplink.mobileapptracking.com
 127.0.0.1 7336.engine.mobileapptracking.com
@@ -243,6 +259,8 @@
 127.0.0.1 7x.cc
 127.0.0.1 7xc4n.com
 127.0.0.1 7zip.fr
+127.0.0.1 8.jump.shinyalto.pro
+127.0.0.1 8.lift.openhorse.me
 127.0.0.1 8168974.fls.doubleclick.net
 127.0.0.1 820.joomsearch.com
 127.0.0.1 829331534d183e7d1f6a-8d91cc88b27b979d0ea53a10ce8855ec.r96.cf5.rackcdn.com
@@ -252,6 +270,8 @@
 127.0.0.1 87a6b28bc7823e67a5bb2a0a6728c702afcae78d.cws.conviva.com
 127.0.0.1 888casino.com
 127.0.0.1 8hj500ro4t7.groovepages.com
+127.0.0.1 9.jump.shinyalto.pro
+127.0.0.1 9.lift.openhorse.me
 127.0.0.1 911.x24hr.com
 127.0.0.1 912.lazulya.com
 127.0.0.1 943.engine.mobileapptracking.com
@@ -2988,6 +3008,7 @@
 127.0.0.1 api.bounceexchange.com
 127.0.0.1 api.branch.io
 127.0.0.1 api.britepool.com
+127.0.0.1 api.btloader.com
 127.0.0.1 api.bttrack.com
 127.0.0.1 api.bugfender.com
 127.0.0.1 api.bugsee.com
@@ -3684,6 +3705,7 @@
 127.0.0.1 b.measuread.com
 127.0.0.1 b.myspace.com
 127.0.0.1 b.ns1p.net
+127.0.0.1 b.pub.network
 127.0.0.1 b.rad.live.com
 127.0.0.1 b.rad.msn.com
 127.0.0.1 b.recwwcc5.info
@@ -4145,6 +4167,7 @@
 127.0.0.1 bottlehere.com
 127.0.0.1 bougyuestelecom.fr
 127.0.0.1 boujois.fr
+127.0.0.1 bouncemultiple.pro
 127.0.0.1 boursidirect.fr
 127.0.0.1 bousedirect.fr
 127.0.0.1 boutique-papillon.fr
@@ -4742,7 +4765,6 @@
 127.0.0.1 cdn.betgorebysson.club
 127.0.0.1 cdn.bizible.com
 127.0.0.1 cdn.blisspointmedia.com
-127.0.0.1 cdn.bluebillywig.com
 127.0.0.1 cdn.blueconic.net
 127.0.0.1 cdn.bluecore.com
 127.0.0.1 cdn.boomtrain.com
@@ -6399,6 +6421,7 @@
 127.0.0.1 downloadplayer.xyz
 127.0.0.1 downloads.larivieracasino.com
 127.0.0.1 downloads.mytvandmovies.com
+127.0.0.1 doxbin.com
 127.0.0.1 dp-sync.dotomi.com
 127.0.0.1 dp1.33across.com
 127.0.0.1 dpbolvw.net
@@ -11491,6 +11514,7 @@
 127.0.0.1 oracleinfinity.io.edgekey.net
 127.0.0.1 oralse.ca
 127.0.0.1 oralse.cx
+127.0.0.1 orange-dragonfly.staticdomains.app
 127.0.0.1 orange-updates.com
 127.0.0.1 orange.npix.net
 127.0.0.1 orangemali.fr
@@ -13994,6 +14018,7 @@
 127.0.0.1 societergenerale.fr
 127.0.0.1 sociomantic.com
 127.0.0.1 socom.es
+127.0.0.1 socrepes.shop
 127.0.0.1 sofaglobal.best
 127.0.0.1 sofia.trustx.org
 127.0.0.1 sofia.whatcaniseeinkiev.info
@@ -16179,7 +16204,6 @@
 127.0.0.1 viasyndimedia.112.2o7.net
 127.0.0.1 viavh1com.112.2o7.net
 127.0.0.1 viay2m.112.2o7.net
-127.0.0.1 vibrantmedia.com
 127.0.0.1 vice-ads-cdn.vice.com
 127.0.0.1 vicodin-store.shengen.ru
 127.0.0.1 vicodin.t-amo.net
@@ -18713,7 +18737,6 @@
 127.0.0.1 www.uqz.com
 127.0.0.1 www.urdoot.win
 127.0.0.1 www.urldelivery.com
-127.0.0.1 www.usefomo.com
 127.0.0.1 www.usemax.de
 127.0.0.1 www.user-shield.com
 127.0.0.1 www.users.dialstart.net
@@ -18732,7 +18755,6 @@
 127.0.0.1 www.venturead.com
 127.0.0.1 www.veritaspartners.co.jp
 127.0.0.1 www.vetmanevi.com
-127.0.0.1 www.vibrantmedia.com
 127.0.0.1 www.victorlutte.cl
 127.0.0.1 www.victory1999.com
 127.0.0.1 www.videoconverterhd.com
